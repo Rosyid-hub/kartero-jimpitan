@@ -64,8 +64,8 @@ table{width:100%;border-collapse:collapse;font-size:13px}th,td{text-align:left;p
 <button class="secondary" onclick="logout()">Keluar akun</button>
 </div>
 <script>
-const SUPABASE_URL = "GANTI_DENGAN_SUPABASE_PROJECT_URL";
-const SUPABASE_ANON_KEY = "GANTI_DENGAN_SUPABASE_ANON_KEY";
+const SUPABASE_URL = "https://qfjlmbygubhbtrwpydcn.supabase.co/rest/v1/";
+const SUPABASE_ANON_KEY = "sb_publishable_MCHY4W98kWckKewrAyLCWw_n2s-ozL6";
 let db=null, currentUser=null, profile=null, houses=[], collections=[], expenses=[], fixed=0;
 const rupiah=n=>new Intl.NumberFormat('id-ID',{style:'currency',currency:'IDR',maximumFractionDigits:0}).format(Number(n||0));
 const today=()=>new Date().toLocaleDateString('en-CA');
